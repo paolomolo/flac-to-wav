@@ -21,7 +21,7 @@ ENV/
 *.swo
 *~
 
-# Audio files (optional - uncomment if you don't want to track these)
-# *.flac
-# *.wav
+# Audio files
+*.flac
+*.wav
 
